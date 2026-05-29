@@ -1,0 +1,16 @@
+# CCS Build outputs
+F2837x_FLASH/
+F2837x_RAM/
+Debug/
+Release/
+
+# Compiled files
+*.out
+*.o
+*.obj
+*.lib
+*.a
+*.d
+*.map
+*.pp
+*.lst

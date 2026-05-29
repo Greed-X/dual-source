@@ -1,0 +1,7 @@
+{
+    "files.associations": {
+        "iddk_pm_servo_f2837x-settings.h": "c",
+        "sci_base.h": "c",
+        "stdio.h": "c"
+    }
+}
